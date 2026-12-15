@@ -83,12 +83,11 @@ void client(int wfd, int rfd) {
     buff[n] = '\0';
     write(1, buff, n);
 }
-
 ```
-
 ## OUTPUT
 
-![Alt text](os_exp3_1.png)
+<img width="907" height="846" alt="image" src="https://github.com/user-attachments/assets/02f7e608-72e4-4f61-8917-0465893df1e1" />
+
 
 ## C Program that illustrate communication between two process using named pipes using Linux API system calls
 
@@ -174,14 +173,12 @@ void client() {
 
     close(fifo_fd);
 }
-
 ```
-
-
 
 ## OUTPUT
 
-![Alt text](os_exp3_2.png)
+<img width="857" height="797" alt="image" src="https://github.com/user-attachments/assets/0460deef-d07d-41e7-aa0b-cd6a8919d8bc" />
+
 
 # RESULT:
 The program is executed successfully.
